@@ -25,3 +25,5 @@
 **1)** HTTP
 - HTTP Version Running : **1.1**
 - Version of HTTP (Server) : **4**
+
+**2)** LANGUAGES(If any, accepted by the browser)
