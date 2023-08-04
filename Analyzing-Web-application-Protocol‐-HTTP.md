@@ -22,5 +22,5 @@
 
 
 ## Information from the above HTTP GET & Response Messages :
-**1)** (a) HTTP Version Running : **1.1**
-       (b) Version of HTTP (Server) : **4**
+> **1)** (a) HTTP Version Running : **1.1**
+>        (b) Version of HTTP (Server) : **4**
