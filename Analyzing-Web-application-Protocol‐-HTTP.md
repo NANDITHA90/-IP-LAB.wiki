@@ -1,3 +1,19 @@
 # A) HTTP GET & Response Messages 
 
-### **1)** Start up your web browser. 
+### **1)** Starting up Web Browser. 
+![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/c128b569-1396-4f4e-9d78-6bd3216b3c19)
+
+### **2)** Starting the Wireshark Packet Sniffer.
+
+**(Not beginning up the Packet Capture, just entered 'HTTP' at the Display-Filter-Specification Window)**
+
+
+
+
+### **3)** Waiting more than a minute (to ensure capturing all relevant packets), and then starting Wireshark packet capture.
+
+### **4)** Opening the following browser for the experiment.
+
+![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/79756064-cc56-40c5-bc9b-b2b49205f5f9)
+
+### **5)** Stopping Wireshark Packet Capture.
