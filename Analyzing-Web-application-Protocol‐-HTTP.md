@@ -115,7 +115,6 @@ only captured HTTP messages will be displayed later in the packet-listing window
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/302b9399-a72d-4dee-a36b-717e6b0a40dd)
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/3e94c0ce-21dd-4b76-8e5e-5018baa5acb5)
 
-### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that 
-only captured HTTP messages will be displayed later in the packet-listing window.
+### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that only captured HTTP messages will be displayed later in the packet-listing window.
 
 
