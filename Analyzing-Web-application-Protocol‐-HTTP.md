@@ -1,22 +1,23 @@
 # A) HTTP GET & Response Messages (FILE - 1)
 
 ### **1)** Starting up Web Browser. 
-![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
 
 ### **2)** Starting the Wireshark Packet Sniffer.
 
 **(Not beginning up the Packet Capture, just entered 'HTTP' at the Display-Filter-Specification Window)**
 
-![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/ba9fcf93-cd30-4ea9-8b7a-57c2cd2595f0)
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/ba9fcf93-cd30-4ea9-8b7a-57c2cd2595f0)
 
 
 ### **3)** Waiting more than a minute (to ensure capturing all relevant packets), and then starting Wireshark packet capture.
 
-![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/f5974489-1f33-4ed4-88c2-5b8021854ee6)
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/f5974489-1f33-4ed4-88c2-5b8021854ee6)
 
 ### **4)** Opening the following browser for the experiment.
 
-![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/79756064-cc56-40c5-bc9b-b2b49205f5f9)
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/79756064-cc56-40c5-bc9b-b2b49205f5f9)
 
 ### **5)** Stopping Wireshark Packet Capture.
 
