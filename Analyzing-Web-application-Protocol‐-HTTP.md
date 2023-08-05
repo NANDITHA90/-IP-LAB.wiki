@@ -7,7 +7,7 @@
 
 **(Not beginning up the Packet Capture, just entered 'HTTP' at the Display-Filter-Specification Window)**
 
-
+![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/ba9fcf93-cd30-4ea9-8b7a-57c2cd2595f0)
 
 
 ### **3)** Waiting more than a minute (to ensure capturing all relevant packets), and then starting Wireshark packet capture.
