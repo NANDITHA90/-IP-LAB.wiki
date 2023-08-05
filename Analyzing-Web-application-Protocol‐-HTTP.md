@@ -29,7 +29,7 @@
 **2)** LANGUAGES(If any, accepted by the browser)
 - **Accept-Language: en-US,en;q=0.9\r\n** (English - US)
 Generic English, It does not specify any particular region.
-- ( ***** ) The browser can accept any language for the response, like it has no specific language preferences and is open to receiving content in any language.
+- ( ** * ** ) The browser can accept any language for the response, like it has no specific language preferences and is open to receiving content in any language.
 
 **3)** IP ADDRESS
 
@@ -38,7 +38,7 @@ Generic English, It does not specify any particular region.
 
 **4)** STATUS CODE 
 
-- Status Code: 404
+- Status Code: **404**
 - Status Code Description : **NOT FOUND**
 
 **5)** HTML FILE LAST MODIFIED
