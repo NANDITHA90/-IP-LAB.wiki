@@ -24,7 +24,7 @@
 ## Information from the above HTTP GET & Response Messages :
 **1)** HTTP
 - HTTP Version Running : **1.1**
-- Version of HTTP (Server) : **4**
+- Version of HTTP (Server) : **1.1**
 
 **2)** LANGUAGES(If any, accepted by the browser)
 - **Accept-Language: en-US,en;q=0.9\r\n** (English - US)
@@ -38,8 +38,9 @@ Generic English, It does not specify any particular region.
 
 **4)** STATUS CODE 
 
-- Status Code: **404**
-- Status Code Description : **NOT FOUND**
+-  HTTP/1.1 200 OK (text/html)
+- Status Code: **200**
+- Status Code Description : **OK**
 
 **5)** HTML FILE LAST MODIFIED
 
@@ -47,14 +48,11 @@ Generic English, It does not specify any particular region.
 
 **6)** CONTENT BYTES RETURNED
 
-- Content length: **209**
+- Content length: **128**
 
 **7)** INSPECTING THE RAW DATA IN THE PACKET CONTENT WINDOW
 
-
-
-
-
+- No, all of the Headers can be found in the Raw Data.
 
 
 # B) HTTP GET & Response Messages (FILE - 2)
