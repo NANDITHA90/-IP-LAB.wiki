@@ -162,3 +162,13 @@ only captured HTTP messages will be displayed later in the packet-listing window
 
 ## Information from the above HTTP GET & Response Messages (File-4):
 
+**16)** STATUS CODE & PHRASE (Server's Response at initial HTTP GET)
+
+- Status Code: **401**
+- Status Code Description: Unauthorized
+- Response Phrase: **Unauthorized**
+
+**17)** NEW FEILD (included in the HTTP GET message)
+- **Authorization: Basic Og==\r\n**
+- **Credentials: :**
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/8858df9f-a8e1-4823-8f5c-da24cd203d97)
