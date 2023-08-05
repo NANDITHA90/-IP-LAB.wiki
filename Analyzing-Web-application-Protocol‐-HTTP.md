@@ -50,11 +50,11 @@ Generic English, It does not specify any particular region.
 
 **6)** CONTENT BYTES RETURNED
 
-- Content length: **128**
+- Content length : **128**
 
 **7)** INSPECTING THE RAW DATA IN THE PACKET CONTENT WINDOW
 
-- No, all of the Headers can be found in the Raw Data.
+- **No**, all of the Headers can be found in the Raw Data.
 
 
 # B) HTTP GET & Response Messages (FILE - 2)
@@ -95,7 +95,7 @@ only captured HTTP messages will be displayed later in the packet-listing window
 
 **11)** STATUS CODE & PHRASE RETURNED
 - Status Code: **304**
--  **HTTP/1.1** Response Phrase: **Not Modified**
+- **HTTP/1.1** Response Phrase: **Not Modified**
 - Explicitly Returned ? **No**, the server did not explicitly return the file's contents in this case. 
 - When the server returns a status code of 304 (Not Modified) in response to an HTTP request, it means that the requested resource has not been modified since the client's last request, and the server is not sending the actual contents of the file in the response.
 - It indicates to the client that the requested resource has not changed since the client's last request, and the client can use its locally cached copy of the resource without downloading it again.
@@ -138,7 +138,7 @@ only captured HTTP messages will be displayed later in the packet-listing window
 
 - Status Code: **404**
 - Status Code Description: NOT FOUND
-- Response Phrase: **NOT FOUND**
+- Response Phrase : **NOT FOUND**
 
 **15)** DATA CONTAINING TCP SEGMENTS (to carry the single HTTP response and the text of the Bill of Rights)
 
