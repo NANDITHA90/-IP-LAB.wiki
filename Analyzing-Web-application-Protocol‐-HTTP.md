@@ -64,14 +64,15 @@ Generic English, It does not specify any particular region.
 
 ### **2)** Starting the Wireshark Packet Sniffer.
 
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/71ebb4ee-e98e-441c-af5a-5481caa27ec2)
+
 ### **3)** Opening the following browser for the experiment.
 
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/a497d718-cc62-44e1-ae68-54b00bf54529)
 
 - After starting the Browser, Refreshing the Page again.
 
-### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that 
-only captured HTTP messages will be displayed later in the packet-listing window.
+### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that only captured HTTP messages will be displayed later in the packet-listing window.
 
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/dcc72b98-ae9d-4f4a-abcd-d3eedfbd4229)
 
@@ -109,6 +110,8 @@ only captured HTTP messages will be displayed later in the packet-listing window
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
 
 ### **2)** Starting the Wireshark Packet Sniffer.
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/c926d513-83ae-4938-be97-1a097c44ce88)
 
 ### **3)** Opening the following browser for the experiment.
 
@@ -151,6 +154,9 @@ only captured HTTP messages will be displayed later in the packet-listing window
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
 
 ### **2)** Starting the Wireshark Packet Sniffer.
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/f49a4ac4-4eaa-4222-9885-dfecf2a637ce)
+
 
 ### **3)** Opening the following browser for the experiment.
 
