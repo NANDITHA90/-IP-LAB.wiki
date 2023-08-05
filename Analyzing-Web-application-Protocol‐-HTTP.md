@@ -144,3 +144,21 @@ only captured HTTP messages will be displayed later in the packet-listing window
 
 - TCP SEGMENTS : **5**
 
+# D) HTTP GET & Response Messages (FILE - 4)
+
+### **1)** Starting up Web Browser (Cleared the Cache).
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
+
+### **2)** Starting the Wireshark Packet Sniffer.
+
+### **3)** Opening the following browser for the experiment.
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/a074bac7-6471-45ca-9b34-7c425f922459)
+
+### **4)** Stopping the Wireshark packet capture and entering 'HTTP' in the display-filter-specification window, so that only captured HTTP messages will be displayed later in the packet-listing window.
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/4ab6f810-d15f-4690-9732-1d4ba5bbc087)
+
+## Information from the above HTTP GET & Response Messages (File-4):
+
