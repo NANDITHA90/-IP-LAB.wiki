@@ -115,6 +115,31 @@ only captured HTTP messages will be displayed later in the packet-listing window
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/302b9399-a72d-4dee-a36b-717e6b0a40dd)
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/3e94c0ce-21dd-4b76-8e5e-5018baa5acb5)
 
-### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that only captured HTTP messages will be displayed later in the packet-listing window.
+### **4)** Stopping the Wireshark packet capture and entering 'HTTP' in the display-filter-specification window, so that only captured HTTP messages will be displayed later in the packet-listing window.
 
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/deda97c2-c32d-4012-a144-0fa27c58b655)
 
+## Information from the above HTTP GET & Response Messages (File-2):
+
+**12)** HTTP GET REQUESTS THE BROWSER SENT
+
+- Sent Requests : **3**
+- Packet Number (containing the GET message for the Bill or Rights) : **103**
+- Packet No. : **103**
+
+**13)** STATUS CODE & PHRASE (REQUEST)
+
+- Packet Number : **175**
+- Status Code: **200**
+- Status Code Description: OK
+- Response Phrase: **OK**
+
+**14)** STATUS CODE & PHRASE (RESPONSE)
+
+- Status Code: **404**
+- Status Code Description: NOT FOUND
+- Response Phrase: **NOT FOUND**
+
+**15)** DATA CONTAINING TCP SEGMENTS (to carry the single HTTP response and the text of the Bill of Rights)
+
+- TCP SEGMENTS : **5**
