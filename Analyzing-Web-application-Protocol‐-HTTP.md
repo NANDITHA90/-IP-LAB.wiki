@@ -21,7 +21,8 @@
 ### **5)** Stopping Wireshark Packet Capture.
 
 
-## Information from the above HTTP GET & Response Messages :
+## Information from the above HTTP GET & Response Messages (File-1):
+
 **1)** HTTP
 - HTTP Version Running : **1.1**
 - Version of HTTP (Server) : **1.1**
@@ -56,3 +57,45 @@ Generic English, It does not specify any particular region.
 
 
 # B) HTTP GET & Response Messages (FILE - 2)
+
+### **1)** Starting up Web Browser. 
+![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
+
+### **2)** Starting the Wireshark Packet Sniffer.
+
+### **3)** Opening the following browser for the experiment.
+
+![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/a497d718-cc62-44e1-ae68-54b00bf54529)
+
+- After starting the Browser, Refreshing the Page again.
+
+### **5)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that 
+only captured HTTP messages will be displayed later in the packet-listing window.
+![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/dcc72b98-ae9d-4f4a-abcd-d3eedfbd4229)
+
+
+## Information from the above HTTP GET & Response Messages (File-2):
+
+**8)** IF-MODIFIED-SINCE
+
+- Available at the HTTP GET : **NO**
+**If-Modified-Since: Sat, 05 Aug 2023 05:11:01 GMT\r\n**
+
+**9)**  SERVER EXPLICITLYRETURN THE CONTENTS OF THE FILE
+
+- **YES**
+- **Content-Type: text/html; charset=iso-8859-1\r\n**
+- It typically means that the server explicitly returned the contents of an HTML file.
+- The "text/html" type indicates that the response body contains HTML content that can be delivered and displayed.
+
+**10)** SECOND HTTP GET REQUEST (from My browser to the Server)
+- Available : **YES** 
+- **If-Modified-Since: Sat, 05 Aug 2023 05:11:01 GMT\r\n**
+
+**11)** STATUS CODE & PHRASE RETURNED
+- Status Code: **304**
+-  **HTTP/1.1** Response Phrase: **Not Modified**
+- Explicitly Returned ? **No**, the server did not explicitly return the file's contents in this case. 
+- When the server returns a status code of 304 (Not Modified) in response to an HTTP request, it means that the requested resource has not been modified since the client's last request, and the server is not sending the actual contents of the file in the response.
+- It indicates to the client that the requested resource has not changed since the client's last request, and the client can use its locally cached copy of the resource without downloading it again.
+- (The server informs the client that it can use its locally cached version of the resource since the server's copy is still valid and unchanged.) 
