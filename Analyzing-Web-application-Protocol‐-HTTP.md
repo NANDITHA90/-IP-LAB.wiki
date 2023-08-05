@@ -59,7 +59,7 @@ Generic English, It does not specify any particular region.
 
 # B) HTTP GET & Response Messages (FILE - 2)
 
-### **1)** Starting up Web Browser. 
+### **1)** Starting up Web Browser (Cleared the Cache). 
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
 
 ### **2)** Starting the Wireshark Packet Sniffer.
@@ -70,7 +70,7 @@ Generic English, It does not specify any particular region.
 
 - After starting the Browser, Refreshing the Page again.
 
-### **5)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that 
+### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that 
 only captured HTTP messages will be displayed later in the packet-listing window.
 
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/dcc72b98-ae9d-4f4a-abcd-d3eedfbd4229)
@@ -100,4 +100,22 @@ only captured HTTP messages will be displayed later in the packet-listing window
 - When the server returns a status code of 304 (Not Modified) in response to an HTTP request, it means that the requested resource has not been modified since the client's last request, and the server is not sending the actual contents of the file in the response.
 - It indicates to the client that the requested resource has not changed since the client's last request, and the client can use its locally cached copy of the resource without downloading it again.
 - (The server informs the client that it can use its locally cached version of the resource since the server's copy is still valid and unchanged.) 
+
+
+# C) HTTP GET & Response Messages (FILE - 3)
+
+### **1)** Starting up Web Browser (Cleared the Cache).
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/633f3a78-a1d0-469a-96bd-b48a66501fdf)
+
+### **2)** Starting the Wireshark Packet Sniffer.
+
+### **3)** Opening the following browser for the experiment.
+
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/302b9399-a72d-4dee-a36b-717e6b0a40dd)
+- ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/3e94c0ce-21dd-4b76-8e5e-5018baa5acb5)
+
+### **4)** Stopping the Wireshark packet capture and entering “http” in the display-filter-specification window, so that 
+only captured HTTP messages will be displayed later in the packet-listing window.
+
 
