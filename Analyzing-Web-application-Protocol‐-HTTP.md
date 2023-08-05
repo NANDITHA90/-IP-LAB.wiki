@@ -119,7 +119,7 @@ only captured HTTP messages will be displayed later in the packet-listing window
 
 - ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/deda97c2-c32d-4012-a144-0fa27c58b655)
 
-## Information from the above HTTP GET & Response Messages (File-2):
+## Information from the above HTTP GET & Response Messages (File-3):
 
 **12)** HTTP GET REQUESTS THE BROWSER SENT
 
@@ -143,3 +143,4 @@ only captured HTTP messages will be displayed later in the packet-listing window
 **15)** DATA CONTAINING TCP SEGMENTS (to carry the single HTTP response and the text of the Bill of Rights)
 
 - TCP SEGMENTS : **5**
+
