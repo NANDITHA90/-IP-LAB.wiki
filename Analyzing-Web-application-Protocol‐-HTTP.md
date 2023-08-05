@@ -1,4 +1,4 @@
-# A) HTTP GET & Response Messages 
+# A) HTTP GET & Response Messages (FILE - 1)
 
 ### **1)** Starting up Web Browser. 
 ![image](https://github.com/NANDITHA90/-IP-LAB/assets/85455463/c128b569-1396-4f4e-9d78-6bd3216b3c19)
@@ -27,3 +27,34 @@
 - Version of HTTP (Server) : **4**
 
 **2)** LANGUAGES(If any, accepted by the browser)
+- **Accept-Language: en-US,en;q=0.9\r\n** (English - US)
+Generic English, It does not specify any particular region.
+- ( ***** ) The browser can accept any language for the response, like it has no specific language preferences and is open to receiving content in any language.
+
+**3)** IP ADDRESS
+
+- Computer's IP Address : **10.11.139.241**
+- gaia.cs.umass.edu IP Address : **128.119.245.12**
+
+**4)** STATUS CODE 
+
+- Status Code: 404
+- Status Code Description : **NOT FOUND**
+
+**5)** HTML FILE LAST MODIFIED
+
+- **Friday, 04 Aug 2023 05:59:02 GMT\r\n**
+
+**6)** CONTENT BYTES RETURNED
+
+- Content length: **209**
+
+**7)** INSPECTING THE RAW DATA IN THE PACKET CONTENT WINDOW
+
+
+
+
+
+
+
+# B) HTTP GET & Response Messages (FILE - 2)
